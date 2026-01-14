@@ -1,0 +1,13 @@
+C:\Users\am640\source\repos\Rest-API\FirstApplication\bin\Debug\net10.0\FirstApplication.deps.json
+C:\Users\am640\source\repos\Rest-API\FirstApplication\bin\Debug\net10.0\FirstApplication.dll
+C:\Users\am640\source\repos\Rest-API\FirstApplication\bin\Debug\net10.0\FirstApplication.pdb
+C:\Users\am640\source\repos\Rest-API\FirstApplication\obj\Debug\net10.0\FirstApplication.csproj.AssemblyReference.cache
+C:\Users\am640\source\repos\Rest-API\FirstApplication\obj\Debug\net10.0\FirstApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\am640\source\repos\Rest-API\FirstApplication\obj\Debug\net10.0\FirstApplication.AssemblyInfoInputs.cache
+C:\Users\am640\source\repos\Rest-API\FirstApplication\obj\Debug\net10.0\FirstApplication.AssemblyInfo.cs
+C:\Users\am640\source\repos\Rest-API\FirstApplication\obj\Debug\net10.0\FirstApplication.csproj.CoreCompileInputs.cache
+C:\Users\am640\source\repos\Rest-API\FirstApplication\obj\Debug\net10.0\FirstApplication.sourcelink.json
+C:\Users\am640\source\repos\Rest-API\FirstApplication\obj\Debug\net10.0\FirstApplication.dll
+C:\Users\am640\source\repos\Rest-API\FirstApplication\obj\Debug\net10.0\refint\FirstApplication.dll
+C:\Users\am640\source\repos\Rest-API\FirstApplication\obj\Debug\net10.0\FirstApplication.pdb
+C:\Users\am640\source\repos\Rest-API\FirstApplication\obj\Debug\net10.0\ref\FirstApplication.dll
